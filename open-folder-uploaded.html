@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/backgrounds.css" />
+    <link rel="stylesheet" href="styles/font.css" />
+    <link rel="stylesheet" href="styles/components/inputs/switch.css" />
+    <link rel="stylesheet" href="styles/components/menu/sidemenu.css" />
+    <link rel="stylesheet" href="styles/stave.css" />
+    <link rel="stylesheet" href="styles/buttons.css" />
+    <link rel="stylesheet" href="styles/library.css" />
+    <link rel="stylesheet" href="styles/components/inputs/slider.css" />
+    <link rel="stylesheet" href="styles/components/inputs/checkbox.css" />
+    <link rel="stylesheet" href="styles/components/inputs/slider-capacity.css" />
+    <link rel="stylesheet" href="styles/components/inputs/slider-volume.css" />
+    <link rel="stylesheet" href="styles/components/inputs/modal-create-folder.css" />
+    <link rel="stylesheet" href="styles/components/inputs/modal-upload-music.css" />
+    <link rel="stylesheet" href="styles/components/inputs/dropdown-profile.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.2.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.2.0/fonts/remixicon.css" rel="stylesheet" />
+    <script src="tailwind.config.cdn.js"></script>
+    <title>Uploaded songs</title>
+  </head>
+  <body class="bg-fixed bg-no-repeat bg-linear-mobile lg:block lg:bg-[#000]">
+    <div class="flex flex-col xl:grid grid-cols-15 xl:h-screen">
+      <div class="xl:shrink-0 xl:bg-[#0B0B0B] xl:relative xl:order-none xl:col-span-2 bg-[#150211] fixed bottom-0 left-1/2 transform -translate-x-1/2 w-full order-last">
+        <div class="logo-main">
+          <img src="images/Logo/splitsound.svg" class="hidden xl:block w-[75%] mt-[12%]" alt="Logo" />
+        </div>
+        <div class="menu">
+          <div>
+            <ul class="flex items-center justify-center gap-[15%] my-6 xl:my-0 xl:block">
+              <li>
+                <a href="app_home.html" class="xl:flex xl:items-center pt-7">
+                  <span class="xl:pl-[20%]">
+                    <img src="images/Icons/navigation/home.svg" alt="Home" class="square:w-[63%] w-7 mx-auto xl:mx-0 xl:w-[68%] 4xl:w-[82%]" />
+                  </span>
+                  <span class="roboto text-sm square:text-base square:pl-[1px] md:font-medium xl:font-normal xl:text-lg md:pl-[8%] xl:pl-[5%] 4xl:text-2xl 4xl:pl-[20px]">Home</span>
+                </a>
+              </li>
+
+              <li>
+                <a href="stave.html" class="xl:flex xl:items-center pt-6">
+                  <span class="xl:pl-[20%]">
+                    <img src="images/Icons/navigation/stave.svg" alt="stave-icon" class="stave-icon square:w-[63%] w-7 xl:w-[68%] 4xl:w-[82%] mx-auto xl:mx-0" />
+                  </span>
+                  <span class="roboto text-sm square:text-base square:pl-[1px] md:font-medium xl:font-normal xl:text-lg md:pl-[8%] xl:pl-[5%] 4xl:text-2xl 4xl:pl-[20px]">Stave</span>
+                </a>
+              </li>
+
+              <li>
+                <a href="library.html" class="xl:flex xl:items-center pt-6">
+                  <span class="xl:pl-[20%]">
+                    <img src="images/Icons/navigation/library.svg" alt="library-icon" class="library-icon square:w-[63%] w-7 xl:w-[68%] 4xl:w-[82%] mx-auto xl:mx-0" />
+                  </span>
+                  <span class="roboto text-sm square:text-base square:pl-[1px] md:font-medium xl:font-normal xl:text-lg md:pl-[8%] xl:pl-[5%] 4xl:text-2xl 4xl:pl-[20px]">Library</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="xl:mt-14">
+            <hr class="menu-line" />
+          </div>
+        </div>
+      </div>
+
+      <!--zvolit cestu pro bg k pc (pro xl a větší)-->
+      <div class="bg-uploaded-folder xl:col-span-9 order-1 xl:order-none">
+        <div class="mx-6 xl:mx-[5%]">
+          <div class="mt-6 xl:mt-[6%] flex items-center">
+            <a href="library.html">
+              <img src="images/Icons/href/back_arrow.svg" class="back-arrow w-5 xl:w-7" alt="back-arrow-img" />
+            </a>
+            <div class="block xl:hidden ml-auto">
+              <img src="images/Icons/href/search-library.svg" class="w-5 mr-2" alt="Search your music" />
+            </div>
+          </div>
+
+          <div class="flex mt-7 xl:mt-[2%]">
+            <div class="uploaded-folder-1 flex items-center h-20 w-20 xl:h-24 xl:w-24">
+              <img src="images/Icons/href/uploaded-folder-icon.svg" class="w-[60%] mx-auto justify-center xl:w-[60%]" alt="folder-img" />
+            </div>
+            <div class="ml-3 xl:ml-[2%]">
+              <p class="open-sans text-[#979797] font-thin text-xs xl:text-sm">Directory • 11 songs</p>
+              <div class="flex">
+                <h2 class="open-sans text-white text-lg xl:text-2xl font-semibold">For students</h2>
+                <img src="images/Icons/href/edit.svg" class="ml-12 w-3 xl:ml-3 xl:w-4" alt="edit-img" />
+              </div>
+              <p class="open-sans text-xs font-semibold text-[#979797]">Add description</p>
+            </div>
+          </div>
+        </div>
+        <div class="relative mt-6 xl:mt-[2%]">
+          <div class="absolute inset-y-1/2 left-0 right-0 bg-[#262626] h-px"></div>
+          <button class="button-pink-upload-music-file relative h-8 ml-[45%] px-5 xl:ml-[56%] xl:px-[3%] xl:h-9">
+            <p class="open-sans text-xs font-medium text-white xl:font-semibold xl:text-sm">Upload music file</p>
+          </button>
+        </div>
+
+        <!-- první kapela -->
+
+        <div class="flex mt-[5%] mx-5 xl:mx-[6%]">
+          <div>
+            <img src="images/templates/band-quadrat.svg" class="w-12 xl:w-14" alt="band-img" />
+          </div>
+          <div class="flex flex-col gap-1 xl:gap-2 grow ml-3 xl:ml-[2%]">
+            <h2 class="open-sans font-normal text-md text-white xl:text-lg xl:font-medium">Frozen Legion</h2>
+            <div class="mt-1 flex gap-2 xl:gap-4 xl:mt-0">
+              <div class="song-in-folder px-2 py-1 grow cursor-pointer xl:px-3" id="myBtn">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <p class="open-sans font-thin text-xs text-[#696969]">MP3 • 5:28</p>
+                    <p class="open-sans text-xs text-[#979797] xl:font-thin xl:text-base">Frostbitten memories</p>
+                  </div>
+                  <img src="images/Icons/href/three-dots.svg" class="mr-1 w-[6px] xl:w-2" alt="menu-img" />
+                </div>
+              </div>
+
+              <div class="flex gap-2 xl:gap-4">
+                <img src="images/Icons/href/hearth2(grey).svg" class="heart2 cursor-pointer w-[18px] xl:w-7" alt="hearth-img" />
+                <img src="images/Icons/href/pink-note.svg" class="heart2 cursor-pointer w-[18px] xl:w-7" alt="stave-img" />
+              </div>
+            </div>
+
+            <div id="myModal" class="modal">
+              <div class="flex justify-center items-center xl:flex-none">
+                <div style="background-color: rgba(33, 33, 33, 0.8)" class="modal-content xl:mt-10 pt-[2px] h-[350px] xl:h-[50%] w-64 sm:w-80 lg:w-[360px] xl:w-[21.5%] xl:-ml-10 backdrop-blur-sm">
+                  <div class="flex items-center mx-4 xl:mx-[7%] mt-4 xl:mt-[7%]">
+                    <img src="images/templates/slipknot.svg" class="w-14 h-14 xl:w-16 xl:h-16" alt="band-img" />
+                    <div class="ml-3 xl:ml-[5%]">
+                      <h2 class="open-sans font-normal text-md xl:text-lg text-white">Slipknot</h2>
+                      <div class="flex items-center">
+                        <p class="open-sans font-normal text-sm xl:text-md text-[#979797]">Wait and bleed</p>
+                        <img src="images/Icons/href/hearth2(grey).svg" class="heart2 cursor-pointer ml-2 w-[18px] xl:w-6" alt="hearth-img" />
+                      </div>
+                    </div>
+                    <div class="ml-auto self-start pt-1">
+                      <img src="images/Icons/href/close-icon.svg" class="js--close cursor-pointer" alt="Close" />
+                    </div>
+                  </div>
+                  <div class="mt-4">
+                    <hr class="song-line" />
+                  </div>
+                  <div class="mx-4 mt-3 xl:mx-[6%] xl:mt-[7%]">
+                    <div class="flex items-center justify-between">
+                      <div>
+                        <p class="open-sans font-normal xl:font-semibold text-sm xl:text-md text-white">Folder</p>
+                        <p class="open-sans font-medium xl:font-semibold text-xs xl:text-sm text-[#979797]">Písničky na kytaru</p>
+                      </div>
+                      <div>
+                        <img src="images/Icons/href/offline-mode-icon.svg" class="heart2 w-5 xl:w-6" alt="Offline mode" />
+                      </div>
+                    </div>
+
+                    <div class="mt-3 xl:mt-[4%]">
+                      <p class="open-sans font-normal xl:font-semibold text-sm xl:text-md text-white">Filename</p>
+                      <p class="open-sans font-medium xl:font-semibold text-xs xl:text-sm text-[#979797]">wait-and-bleed.mp3</p>
+                    </div>
+
+                    <div class="mt-3 xl:mt-[4%]">
+                      <p class="open-sans font-normal xl:font-semibold text-sm xl:text-md text-white">Music genre</p>
+                      <p class="open-sans font-medium xl:font-semibold text-xs xl:text-sm text-[#979797]">Metal</p>
+                    </div>
+
+                    <div class="mt-3 xl:mt-[4%] flex items-center justify-between">
+                      <div>
+                        <p class="open-sans font-normal xl:font-semibold text-sm xl:text-md text-white">Uploaded</p>
+                        <p class="open-sans font-medium xl:font-semibold text-xs xl:text-sm text-[#979797]">20th September 2022</p>
+                      </div>
+                      <div>
+                        <img src="images/Icons/href/Delete(bin).svg" class="heart2 w-4 xl:w-5" alt="Offline mode" />
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="bg-[#3D3D3D] open-in-stave rounded-[5px] h-14 mt-[8%] flex items-center justify-center">
+                    <p class="open-sans font-semibold xl:font-bold text-md xl:text-lg text-white">Open in stave</p>
+                    <img src="images/Icons/href/stave.svg" class="ml-2 xl:ml-[3%] w-5 xl:w-7" alt="Stave" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex gap-2 xl:gap-4 xl:mt-0">
+              <div class="song-in-folder px-2 py-1 grow cursor-pointer xl:px-3" id="myBtn">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <p class="open-sans font-thin text-xs text-[#696969]">MP3 • 5:28</p>
+                    <p class="open-sans text-xs text-[#979797] xl:font-thin xl:text-base">Frostbitten memories</p>
+                  </div>
+                  <img src="images/Icons/href/three-dots.svg" class="mr-1 w-[6px] xl:w-2" alt="menu-img" />
+                </div>
+              </div>
+
+              <div class="flex gap-2 xl:gap-4">
+                <img src="images/Icons/href/hearth2(grey).svg" class="heart2 cursor-pointer w-[18px] xl:w-7" alt="hearth-img" />
+                <img src="images/Icons/href/pink-note.svg" class="heart2 cursor-pointer w-[18px] xl:w-7" alt="stave-img" />
+              </div>
+            </div>
+
+            <div class="flex gap-2 xl:gap-4 xl:mt-0">
+              <div class="song-in-folder px-2 py-1 grow cursor-pointer xl:px-3" id="myBtn">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <p class="open-sans font-thin text-xs text-[#696969]">MP3 • 5:28</p>
+                    <p class="open-sans text-xs text-[#979797] xl:font-thin xl:text-base">Frostbitten memories</p>
+                  </div>
+                  <img src="images/Icons/href/three-dots.svg" class="mr-1 w-[6px] xl:w-2" alt="menu-img" />
+                </div>
+              </div>
+
+              <div class="flex gap-2 xl:gap-4">
+                <img src="images/Icons/href/hearth2(grey).svg" class="heart2 cursor-pointer w-[18px] xl:w-7" alt="hearth-img" />
+                <img src="images/Icons/href/pink-note.svg" class="heart2 cursor-pointer w-[18px] xl:w-7" alt="stave-img" />
+              </div>
+            </div>
+
+            <div class="flex gap-2 xl:gap-4 xl:mt-0">
+              <div class="song-in-folder px-2 py-1 grow cursor-pointer xl:px-3" id="myBtn">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <p class="open-sans font-thin text-xs text-[#696969]">MP3 • 5:28</p>
+                    <p class="open-sans text-xs text-[#979797] xl:font-thin xl:text-base">Frostbitten memories</p>
+                  </div>
+                  <img src="images/Icons/href/three-dots.svg" class="mr-1 w-[6px] xl:w-2" alt="menu-img" />
+                </div>
+              </div>
+
+              <div class="flex gap-2 xl:gap-4">
+                <img src="images/Icons/href/hearth2(grey).svg" class="heart2 cursor-pointer w-[18px] xl:w-7" alt="hearth-img" />
+                <img src="images/Icons/href/pink-note.svg" class="heart2 cursor-pointer w-[18px] xl:w-7" alt="stave-img" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- druhá kapela -->
+
+        <div class="flex mt-[5%] mx-5 xl:mx-[6%]">
+          <div>
+            <img src="images/templates/band-quadrat.svg" class="w-12 xl:w-14" alt="band-img" />
+          </div>
+          <div class="flex flex-col gap-1 xl:gap-2 grow ml-3 xl:ml-[2%]">
+            <h2 class="open-sans font-normal text-md text-white xl:text-lg xl:font-medium">Frozen Legion</h2>
+            <div class="mt-1 flex gap-2 xl:gap-4 xl:mt-0">
+              <div class="song-in-folder px-2 py-1 grow cursor-pointer xl:px-3" id="myBtn">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <p class="open-sans font-thin text-xs text-[#696969]">MP3 • 5:28</p>
+                    <p class="open-sans text-xs text-[#979797] xl:font-thin xl:text-base">Frostbitten memories</p>
+                  </div>
+                  <img src="images/Icons/href/three-dots.svg" class="mr-1 w-[6px] xl:w-2" alt="menu-img" />
+                </div>
+              </div>
+
+              <div class="flex gap-2 xl:gap-4">
+                <img src="images/Icons/href/hearth2(grey).svg" class="heart2 cursor-pointer w-[18px] xl:w-7" alt="hearth-img" />
+                <img src="images/Icons/href/pink-note.svg" class="heart2 cursor-pointer w-[18px] xl:w-7" alt="stave-img" />
+              </div>
+            </div>
+
+            <div class="flex gap-2 xl:gap-4 xl:mt-0">
+              <div class="song-in-folder px-2 py-1 grow cursor-pointer xl:px-3" id="myBtn">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <p class="open-sans font-thin text-xs text-[#696969]">MP3 • 5:28</p>
+                    <p class="open-sans text-xs text-[#979797] xl:font-thin xl:text-base">Frostbitten memories</p>
+                  </div>
+                  <img src="images/Icons/href/three-dots.svg" class="mr-1 w-[6px] xl:w-2" alt="menu-img" />
+                </div>
+              </div>
+
+              <div class="flex gap-2 xl:gap-4">
+                <img src="images/Icons/href/hearth2(grey).svg" class="heart2 cursor-pointer w-[18px] xl:w-7" alt="hearth-img" />
+                <img src="images/Icons/href/pink-note.svg" class="heart2 cursor-pointer w-[18px] xl:w-7" alt="stave-img" />
+              </div>
+            </div>
+
+            <div class="flex gap-2 xl:gap-4 xl:mt-0">
+              <div class="song-in-folder px-2 py-1 grow cursor-pointer xl:px-3" id="myBtn">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <p class="open-sans font-thin text-xs text-[#696969]">MP3 • 5:28</p>
+                    <p class="open-sans text-xs text-[#979797] xl:font-thin xl:text-base">Frostbitten memories</p>
+                  </div>
+                  <img src="images/Icons/href/three-dots.svg" class="mr-1 w-[6px] xl:w-2" alt="menu-img" />
+                </div>
+              </div>
+
+              <div class="flex gap-2 xl:gap-4">
+                <img src="images/Icons/href/hearth2(grey).svg" class="heart2 cursor-pointer w-[18px] xl:w-7" alt="hearth-img" />
+                <img src="images/Icons/href/pink-note.svg" class="heart2 cursor-pointer w-[18px] xl:w-7" alt="stave-img" />
+              </div>
+            </div>
+
+            <div class="flex gap-2 xl:gap-4 xl:mt-0">
+              <div class="song-in-folder px-2 py-1 grow cursor-pointer xl:px-3" id="myBtn">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <p class="open-sans font-thin text-xs text-[#696969]">MP3 • 5:28</p>
+                    <p class="open-sans text-xs text-[#979797] xl:font-thin xl:text-base">Frostbitten memories</p>
+                  </div>
+                  <img src="images/Icons/href/three-dots.svg" class="mr-1 w-[6px] xl:w-2" alt="menu-img" />
+                </div>
+              </div>
+
+              <div class="flex gap-2 xl:gap-4">
+                <img src="images/Icons/href/hearth2(grey).svg" class="heart2 cursor-pointer w-[18px] xl:w-7" alt="hearth-img" />
+                <img src="images/Icons/href/pink-note.svg" class="heart2 cursor-pointer w-[18px] xl:w-7" alt="stave-img" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hidden xl:block xl:bg-[#0B0B0B] xl:col-span-4 xl:order-none">
+        <div class="upper-right-bar flex items-center lg:mt-[9%] lg:ml-[7%]">
+          <div class="dropdown">
+            <button onclick="myFunction()" class="dropbtn profile-button flex items-center square:w-32 square:h-9 lg:w-36 lg:h-10">
+              <img src="images/templates/klarisa.svg" class="w-[25%] lg:ml-[2px] inline-block pointer-events-none" alt="profile-icon" />
+              <span class="open-sans font-semibold text-white square:text-base lg:text-lg lg:ml-[8%] inline-block pointer-events-none">Klarisa</span>
+            </button>
+            <div id="myDropdown" class="dropdown-content">
+              <a href="settings.html">
+                <div class="flex items-center gap-x-2">
+                  <img src="images/Icons/href/my-profile.svg" class="w-5" alt="Profile" />
+                  <div class="grow text-left">
+                    <p class="open-sans font-semibold text-base text-[#9F9F9F]">My profile</p>
+                  </div>
+                </div>
+              </a>
+              <div class="mx-[12%]">
+                <hr class="profile-line" />
+              </div>
+              <a href="settings.html">
+                <div class="flex items-center gap-x-2">
+                  <img src="images/Icons/href/settings-profile.svg" class="w-6" alt="Profile" />
+                  <div class="grow text-left -ml-[3.4px]">
+                    <p class="open-sans font-semibold text-base text-[#9F9F9F]">Settings</p>
+                  </div>
+                </div>
+              </a>
+              <div class="mx-[12%]">
+                <hr class="profile-line" />
+              </div>
+              <a href="index.html">
+                <div class="flex items-center gap-x-2">
+                  <img src="images/Icons/href/logout.svg" class="w-5" alt="Profile" />
+                  <div class="grow text-left">
+                    <p class="open-sans font-semibold text-base text-[#DA6AC2]">Logout</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="flex ml-auto">
+            <a href="notification.html">
+              <img src="images/Icons/href/notification-icon.svg" class="notification square:w-[30px] lg:w-[34px] lg:ml-[12px]" alt="notification-icon" />
+            </a>
+
+            <a href="premium.html">
+              <img src="images/Icons/href/premium-icon-yellow.svg" class="premium square:w-[29px] lg:w-[33px] lg:ml-[8px]" alt="premium-icon" />
+            </a>
+
+            <a href="settings.html">
+              <img src="images/Icons/href/settings-icon.svg" class="settings square:w-[30px] square:mr-6 lg:w-[34px] lg:mr-7 lg:ml-[8px]" alt="settings-icon" />
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:mt-[8%] lg:mx-[9%]">
+          <h3 class="roboto font-medium text-lg text-white">Your storage</h3>
+          <div class="flex lg:mt-[3%] items-center">
+            <p class="open-sans font-medium text-sm text-white">Free space</p>
+            <div class="ml-auto">
+              <div>
+                <div><input id="slider-capacity" type="range" class="w-32" min="0" max="100" value="50" /></div>
+              </div>
+              <div>
+                <p class="open-sans font-normal text-xs text-[#979797] ml-auto">Used 76% from 1 GB</p>
+              </div>
+            </div>
+          </div>
+          <div class="flex mt-[3%]">
+            <p class="open-sans font-medium text-sm text-white">Songs count</p>
+            <p class="open-sans font-medium text-sm text-[#979797] ml-auto">50</p>
+          </div>
+          <div class="flex mt-[3%]">
+            <p class="open-sans font-medium text-sm text-white">Folder count</p>
+            <p class="open-sans font-medium text-sm text-[#979797] ml-auto">5</p>
+          </div>
+          <div class="flex mt-[3%]">
+            <p class="open-sans font-medium text-sm text-white">This week</p>
+            <p class="open-sans font-medium text-sm text-[#979797] ml-auto">5 uploaded songs</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Get the modal
+      var modal = document.getElementById("myModal");
+
+      // Get the button that opens the modal
+      var btn = document.getElementById("myBtn");
+
+      // Get the <span> element that closes the modal
+      var span = document.getElementsByClassName("js--close")[0];
+
+      // When the user clicks the button, open the modal
+      btn.onclick = function () {
+        modal.style.display = "block";
+      };
+
+      // When the user clicks on <span> (x), close the modal
+      span.onclick = function () {
+        modal.style.display = "none";
+      };
+
+      // When the user clicks anywhere outside of the modal, close it
+      window.onclick = function (event) {
+        if (event.target == modal) {
+          modal.style.display = "none";
+        }
+      };
+    </script>
+
+    <script>
+      /* When the user clicks on the button, 
+    toggle between hiding and showing the dropdown content */
+      function myFunction() {
+        document.getElementById("myDropdown").classList.toggle("show");
+      }
+
+      // Close the dropdown if the user clicks outside of it
+      window.onclick = function (event) {
+        if (!event.target.matches(".dropbtn")) {
+          var dropdowns = document.getElementsByClassName("dropdown-content");
+          var i;
+          for (i = 0; i < dropdowns.length; i++) {
+            var openDropdown = dropdowns[i];
+            if (openDropdown.classList.contains("show")) {
+              openDropdown.classList.remove("show");
+            }
+          }
+        }
+      };
+    </script>
+  </body>
+</html>

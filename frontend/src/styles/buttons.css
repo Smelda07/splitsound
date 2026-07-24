@@ -1,0 +1,135 @@
+.button-pink-1 { /*Login, Continue..*/
+    background-color: #FF43D6;
+    color: black;
+    border-radius: 35px;
+    border: 1px solid #000000;
+}
+
+.button-pink-1:hover {
+    background-color: #FB64DA;
+}
+
+.button-pink-7 { /*nahrát soubor*/
+    background: #5E194F;
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 100;
+    color: #FFFFFF;
+    transition: 0.2s;
+}
+
+.button-pink-7:hover { /*nahrát soubor*/
+    background: #81196A;
+    border-radius: 14px;
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 100;
+    color: #FFFFFF;
+}
+
+.button-white-10 { /*profile*/
+    background: #1E1E1E;
+    border: 1px solid #5E5E5E;
+    border-radius: 50px;
+}
+
+.button-pink-6 { /*spouštění, loop..*/
+    background: #840C71;
+    border: 1px solid #1C1C1C;
+    border-radius: 50px;
+    transition: 0.2s;
+}
+
+.button-pink-6:hover {
+    background-color: #C413A7;
+}
+
+.button-white-20 { /*přihlášní-spotify, facebook*/
+    background: #121212;
+    border: 1px solid #3D3D3D;
+    border-radius: 35px;  
+    display: flex;  
+    align-items: center;
+    justify-content: center;
+    padding-left: 30px;
+}
+
+.button-white-20:hover {
+    background-color: #1B1B1B;
+}
+
+.button-white-20 span {
+    margin-right: auto;
+    margin-left: -20px;
+}
+
+.button-white-20 img {
+    margin-right: auto;
+    /*width: 32px; ;;; nemůže být nastavena na pevno v css kvůli responzivitě na zařízeních <sm rozměru */
+    height: auto;
+}
+
+.button-premium-getstarted {
+    background: #FF9B3F;
+    border-radius: 100px;
+}
+
+.button-premium-getstarted:hover {
+    background-color: #FFB36D;
+    transition-property: 0.1s;
+    transition-delay: 0.1s;
+}
+
+.button-premium-showmore {
+    background-color: transparent;
+    border-radius: 100px;
+    transition: 0.1s;
+}
+
+.button-premium-showmore:hover {
+    background: rgba(140, 140, 140, 0.17);
+}
+
+.button-export-stave-download {
+    background: linear-gradient(180deg, rgba(231, 79, 188, 0.75) 0%, rgba(236, 40, 181, 0.75) 92.71%, rgba(199, 30, 151, 0.4275) 100%);
+    border-radius: 6px;
+}
+
+.button-export-stave-download:hover {
+    background: linear-gradient(180deg, rgba(231, 79, 188, 0.85) 0%, rgba(236, 40, 181, 0.85) 92.71%, rgba(199, 30, 151, 0.48) 100%);
+    box-shadow: 0px 4px 1px rgba(0, 0, 0, 0.25);
+    border-radius: 6px;
+}
+
+.button-pink-upload-music-file {
+    border-radius: 6px;
+    background: linear-gradient(180deg, #C71E97 0%, rgba(199, 30, 151, 0.57) 100%);
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    transition: 0.5s;
+}
+
+.button-pink-upload-music-file:hover {
+    border-radius: 6px;
+    background: linear-gradient(180deg, #FF00B8 0%, rgba(199, 30, 151, 0.67) 100%);
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+.try-it-for-free-button{
+    border-radius: 100px;
+    background: #00D649;
+}
+
+.try-it-for-free-button:hover {
+    background: #00EF51;
+    transition-duration: 0.1s;
+}
+
+.start-now-button{
+    border-radius: 100px;
+    background: #009D35;
+}
+
+.start-now-button:hover {
+    background: #02B740;
+    transition-duration: 0.1s;
+}

@@ -1,0 +1,122 @@
+.input-white-10 {
+    background-color: #1E1E1E;
+    color: #979797;
+    border: 1px solid #3D3D3D;
+    border-radius: 2px;
+}
+
+.input-white-10:hover,.input-white-10:focus {
+    border-color: #5E5E5E;
+}
+
+.input-white-10::placeholder {
+    color: #3D3D3D;
+}
+
+.label {
+    color: white;
+    font-weight: 900;
+    font-family: 'Roboto';
+    border: 1px solid #000000;
+    text-shadow: 100px 100px 30px rgba(0, 0, 0, 0.25);
+}
+
+.input-radio-image {
+    border-radius: 10px;
+}
+
+.input-checkbox {
+  background: #1E1E1E;
+  border: 1px solid #3D3D3D;
+  border-radius: 8px;
+  /*width: 32px; height: 32px;*/
+}
+.input-linear-white-16 { /*Search*/
+  background: linear-gradient(180deg, #FFFFFF 0%, rgba(247, 247, 247, 0.74) 100%);
+  border: 1px solid #1E1E1E;
+  border-radius: 50px;
+}
+/*posuvné tlačítko*/
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 32px;
+  }
+  
+  .switch input { 
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+  
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0px;
+    margin-left:0px;
+    right: 0;
+    bottom: 0;
+    -webkit-transition: .5s;
+    transition: .5s;
+  }
+
+  .slider-pink {
+    background-color: #1E1E1E;
+    border: 2px solid #3D3D3D;
+  }
+
+  .slider-pink:before {
+    background-color: #5E5E5E;
+    border:1px solid #FFFFFF;
+  }
+
+  .slider-green {
+    background: #1E1E1E;
+    border: 1px solid #3D3D3D;
+  }
+
+  .slider-green:before {
+    background: #005843;
+    border: 1px solid #00FFC2;
+  }
+
+  .slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left:-0.5px;
+    -webkit-transition: .4s;
+    transition: .4s;
+  }
+  
+  input:checked + .slider-pink {
+    background-color: #1E1E1E
+    ;
+  }
+
+  input:checked + .slider:before {
+    -webkit-transform: translateX(26px);
+    -ms-transform: translateX(26px);
+    transform: translateX(26px);
+  }
+
+  input:checked + .slider-pink:before {
+    background: #5E194F;
+    border: 1px solid #FF43D6;
+  }
+  
+  input:checked + .slider-green:before {
+    background: #005843;
+    border: 1px solid #00FFC2;
+  }
+
+  .slider.round {
+    border-radius: 34px;
+  }
+  
+  .slider.round:before {
+    border-radius: 50%;
+  }

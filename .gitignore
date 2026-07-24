@@ -1,0 +1,33 @@
+# Virtual Environments (TOTO způsobovalo sekání!)
+bp_env/
+demucs_env/
+venv/
+.venv/
+env/
+**/bp_env/
+**/demucs_env/
+**/venv/
+
+# Node / Frontend
+node_modules/
+**/node_modules/
+dist/
+.env
+.env.local
+
+# Python / Cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Splitsound dočasná data a databáze
+*.db
+*.sqlite3
+backend/app/uploads/*
+backend/app/processed/*
+!backend/app/uploads/.gitkeep
+!backend/app/processed/.gitkeep
+
+# Systémové soubory
+.DS_Store
+Thumbs.db

@@ -1,0 +1,75 @@
+.checkbox-container2 {
+    display: block;
+    position: relative;
+    padding-left: 32px;
+    font-size: 22px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    text-align: left;
+    color: #FFF;
+  }
+  
+  /* Hide the browser's default checkbox */
+  .checkbox-container2 input {
+    position: absolute;
+    opacity: 0;
+    height: 0;
+    width: 0;
+  }
+  
+  /* Create a custom checkbox */
+  .checkmark2 {
+    position: absolute;
+    top: 73%;
+    left: 3%;
+    transform: translate(-50%, -50%);
+    height: 21px;
+    width: 21px;
+    background-color: #4D4D4D;
+    border: 1px solid #BFBFBF;
+    border-radius: 4px;
+  }
+  
+  /* On mouse-over, add a grey background color */
+  .checkbox-container2:hover input ~ .checkmark2 {
+    background: #3A3A3A;
+    border: 1px solid #919191;
+  }
+  
+  /* When the checkbox is checked, add a blue background */
+  .checkbox-container2 input:checked ~ .checkmark2 {
+    background-color: #6F6F6F;
+  }
+  
+  /* Create the checkmark/indicator (hidden when not checked) */
+  .checkmark2:after {
+    content: "";
+    position: absolute;
+    display: none;
+  }
+  
+  /* Show the checkmark when checked */
+  .checkbox-container2 input:checked ~ .checkmark2:after {
+    display: block;
+  }
+  
+  /* Style the checkmark/indicator */
+  .checkbox-container2 .checkmark2:after {
+    position: absolute;
+    top: 19%;
+    left: 35%;
+    transform: translate(-50%, -50%);
+    width: 27%; /* Šířka fajfky je 50% šířky checkboxu */
+    height: 50%; /* Výška fajfky je 50% výšky checkboxu */
+    border: solid white;
+    border-width: 0 2.3px 2.3px 0;
+    -webkit-transform: rotate(42deg);
+    -ms-transform: rotate(42deg);
+    transform: rotate(42deg);
+  }
+  
+  .test:checked {
+    background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg viewBox='0 0 16 16' fill='%23fff' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12.207 4.793a1 1 0 0 1 0 1.414l-5 5a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414L6.5 9.086l4.293-4.293a1 1 0 0 1 1.414 0z'/%3E%3C/svg%3E");
+  }

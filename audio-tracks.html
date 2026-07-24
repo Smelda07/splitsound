@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/backgrounds.css" />
+    <link rel="stylesheet" href="styles/font.css" />
+    <link rel="stylesheet" href="styles/components/inputs/switch.css" />
+    <link rel="stylesheet" href="styles/components/menu/sidemenu.css" />
+    <link rel="stylesheet" href="styles/stave.css" />
+    <link rel="stylesheet" href="styles/buttons.css" />
+    <link rel="stylesheet" href="styles/components/inputs/checkbox.css" />
+    <link rel="stylesheet" href="styles/components/inputs/slider-capacity.css" />
+    <link rel="stylesheet" href="styles/components/inputs/slider-volume.css" />
+    <link rel="stylesheet" href="styles/components/inputs/modal-export-stave.css" />
+    <link rel="stylesheet" href="styles/components/inputs/checkbox-stave.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.2.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles/components/inputs/dropdown-profile.css" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.2.0/fonts/remixicon.css" rel="stylesheet" />
+    <script src="tailwind.config.cdn.js"></script>
+    <title>Audio tracks</title>
+  </head>
+  <body class="bg-linear-white-10">
+    <div class="grid grid-cols-15 h-screen">
+      <div class="bg-white-17 col-span-2 h-screen">
+        <div class="logo-main">
+          <img src="images/Logo/splitsound.svg" class="w-[75%] mt-[12%]" alt="Logo" />
+        </div>
+        <div class="menu">
+          <ul>
+            <li>
+              <a href="app_home.html" class="flex items-center pt-7">
+                <span class="lg:pl-[20%]">
+                  <img src="images/Icons/navigation/home.svg" alt="home-icon" class="home-icon square:w-[63%] lg:w-[68%] 4xl:w-[82%]" />
+                </span>
+                <span class="roboto square:text-base square:pl-[1px] lg:text-lg lg:pl-[9px] 4xl:text-2xl 4xl:pl-[20px]">Home</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="stave.html" class="flex items-center pt-6">
+                <span class="lg:pl-[20%]">
+                  <img src="images/Icons/navigation/stave.svg" alt="stave-icon" class="stave-icon square:w-[63%] lg:w-[68%] 4xl:w-[82%]" />
+                </span>
+                <span class="roboto square:text-base square:pl-[1px] lg:text-lg lg:pl-[9px] 4xl:text-2xl 4xl:pl-[20px]">Stave</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="library.html" class="flex items-center pt-6">
+                <span class="lg:pl-[20%]">
+                  <img src="images/Icons/navigation/library.svg" alt="library-icon" class="library-icon square:w-[63%] lg:w-[68%] 4xl:w-[82%]" />
+                </span>
+                <span class="roboto square:text-base square:pl-[1px] lg:text-lg lg:pl-[9px] 4xl:text-2xl 4xl:pl-[20px]">Library</span>
+              </a>
+            </li>
+          </ul>
+
+          <div class="mt-14">
+            <hr class="menu-line" />
+          </div>
+
+          <div class="flex lg:mt-8 justify-center items-center lg:ml-5">
+            <div>
+              <a href="#"><img src="images/Icons/href/volume.svg" class="lg:w-[20px]" alt="volume-icon" /></a>
+            </div>
+            <div class="lg:pl-4">
+              <input id="slider-volume" type="range" min="0" max="100" value="50" />
+            </div>
+          </div>
+
+          <div class="lg:mt-8 lg:ml-6">
+            <div class="float-left">
+              <p class="open-sans text-sm font-semibold text-white">Notes/Tabulators</p>
+            </div>
+            <div class="float-right lg:mr-3">
+              <label class="switch square:h-[21px] 1366x768:h-[21px] lg:h-[18px] lg:ml-2">
+                <input type="checkbox" id="remember_me_check_box" />
+                <span class="slider slider-pink round"></span>
+              </label>
+            </div>
+          </div>
+
+          <div class="lg:pt-10 lg:ml-6">
+            <div class="float-left">
+              <p class="open-sans text-sm font-semibold text-white">Hide/Show Text</p>
+            </div>
+            <div class="float-right lg:mr-3">
+              <label class="switch square:h-[21px] 1366x768:h-[21px] lg:h-[18px] lg:ml-2">
+                <input type="checkbox" id="remember_me_check_box" />
+                <span class="slider slider-pink round"></span>
+              </label>
+            </div>
+          </div>
+
+          <div class="lg:pt-10 lg:ml-6">
+            <div class="float-left">
+              <p class="open-sans text-sm font-semibold text-white">
+                Hide/Show Audio <br />
+                track
+              </p>
+            </div>
+            <div class="float-right lg:mr-3">
+              <label class="switch square:h-[21px] 1366x768:h-[21px] lg:h-[18px] lg:ml-2">
+                <input type="checkbox" id="remember_me_check_box" />
+                <span class="slider slider-pink round"></span>
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white-11 col-span-12 h-screen">
+        <div class="mt-10">
+          <div class="grid grid-cols-11">
+            <div class="col-span-4">
+              <div class="flex items-center">
+                <div class="band-album flex items-center lg:w-[85px] lg:h-[85px] lg:ml-10">
+                  <img src="images/templates/add-song.svg" class="justify-center lg:mx-auto lg:w-7" alt="add-song" />
+                </div>
+                <div class="lg:ml-6">
+                  <div class="flex items-center">
+                    <h2 class="roboto font-regular text-2xl text-white">Band - song</h2>
+                    <img src="images/Icons/href/hearth1(white).svg" class="heart1 cursor-pointer w-6 ml-8" alt="Like a song" />
+                  </div>
+                  <p class="roboto font-regular text-base text-white">choosen instrument</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-span-4">
+              <div class="w-[90%] ml-[5%]">
+                <form action="" class="search-bar flex items-center">
+                  <button type="submit"><img src="images/Icons/href/search.svg" class="lg:w-6 lg:ml-3" alt="search-icon" /></button>
+                  <input type="text" autocomplete="off" class="text-lg placeholder-[#5E5E5E] w-full h-10 pl-3 tabletMD:h-12 square:text-base text-[#5E5E5E] 1366x768:text-base 1366x768:pl-4" placeholder="Search" name="q" />
+                </form>
+              </div>
+            </div>
+
+            <div class="col-span-3">
+              <div class="flex items-center">
+                <div class="upper-right-bar flex items-center ml-auto mr-[4%]">
+                  <div class="dropdown">
+                    <button onclick="myFunction()" class="dropbtn profile-button flex items-center square:w-32 square:h-9 lg:w-36 lg:h-10">
+                      <img src="images/templates/klarisa.svg" class="w-[25%] lg:ml-[2px] inline-block pointer-events-none" alt="profile-icon" />
+                      <span class="open-sans font-semibold text-white square:text-base lg:text-lg lg:ml-[8%] inline-block pointer-events-none">Klarisa</span>
+                    </button>
+                    <div id="myDropdown" class="dropdown-content">
+                      <a href="settings.html">
+                        <div class="flex items-center gap-x-2">
+                          <img src="images/Icons/href/my-profile.svg" class="w-5" alt="Profile" />
+                          <div class="grow text-left">
+                            <p class="open-sans font-semibold text-base text-[#9F9F9F]">My profile</p>
+                          </div>
+                        </div>
+                      </a>
+                      <div class="mx-[12%]">
+                        <hr class="profile-line" />
+                      </div>
+                      <a href="settings.html">
+                        <div class="flex items-center gap-x-2">
+                          <img src="images/Icons/href/settings-profile.svg" class="w-6" alt="Profile" />
+                          <div class="grow text-left -ml-[3.4px]">
+                            <p class="open-sans font-semibold text-base text-[#9F9F9F]">Settings</p>
+                          </div>
+                        </div>
+                      </a>
+                      <div class="mx-[12%]">
+                        <hr class="profile-line" />
+                      </div>
+                      <a href="index.html">
+                        <div class="flex items-center gap-x-2">
+                          <img src="images/Icons/href/logout.svg" class="w-5" alt="Profile" />
+                          <div class="grow text-left">
+                            <p class="open-sans font-semibold text-base text-[#DA6AC2]">Logout</p>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mr-[5%]">
+                  <a href="settings.html">
+                    <img src="images/Icons/href/settings-icon.svg" class="settings lg:w-[34px] ml-auto" alt="settings-icon" />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:mt-4 lg:ml-4">
+          <div class="grid grid-cols-11">
+            <div class="col-span-5 lg:pl-4">
+              <div class="active-sound-tracks">
+                <h4 class="open-sans font-semibold text-base text-[#F770DA]">Active sound tracks</h4>
+              </div>
+              <div class="flex lg:pt-2 flex-wrap gap-2">
+                <div class="flex flex-shrink-0 max-w-full">
+                  <div class="w-16 flex w-max gap-x-1">
+                    <div>
+                      <div class="leading-none open-sans font-extralight text-sm text-[#DFDFDF] pr-[8px]">Vocal 1</div>
+                      <div><input id="slider-volume" type="range" class="w-14" min="0" max="100" value="50" /></div>
+                    </div>
+                    <div>
+                      <label class="checkbox-container" for="checkbox1">
+                        <input type="checkbox" name="terms" id="checkbox1" />
+                        <span class="checkmark lg:w-[15px] lg:h-[15px]"></span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="flex flex-shrink-0 max-w-full">
+                  <div class="w-16 flex w-max gap-x-1">
+                    <div>
+                      <div class="leading-none open-sans font-extralight text-sm text-[#DFDFDF] pr-[8px]">Guitar</div>
+                      <div><input id="slider-volume" type="range" class="w-14" min="0" max="100" value="50" /></div>
+                    </div>
+                    <div>
+                      <label class="checkbox-container" for="checkbox2">
+                        <input type="checkbox" name="terms" id="checkbox2" />
+                        <span class="checkmark lg:w-[15px] lg:h-[15px]"></span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="flex flex-shrink-0 max-w-full">
+                  <div class="w-16 flex w-max gap-x-1">
+                    <div>
+                      <div class="leading-none open-sans font-extralight text-sm text-[#DFDFDF] pr-[8px]">Bass</div>
+                      <div><input id="slider-volume" type="range" class="w-14" min="0" max="100" value="50" /></div>
+                    </div>
+                    <div>
+                      <label class="checkbox-container" for="checkbox3">
+                        <input type="checkbox" name="terms" id="checkbox3" />
+                        <span class="checkmark lg:w-[15px] lg:h-[15px]"></span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="flex flex-shrink-0 max-w-full">
+                  <div class="w-16 flex w-max gap-x-1">
+                    <div>
+                      <div class="leading-none open-sans font-extralight text-sm text-[#DFDFDF] pr-[8px]">Piano</div>
+                      <div><input id="slider-volume" type="range" class="w-14" min="0" max="100" value="50" /></div>
+                    </div>
+                    <div>
+                      <label class="checkbox-container" for="checkbox4">
+                        <input type="checkbox" name="terms" id="checkbox4" />
+                        <span class="checkmark lg:w-[15px] lg:h-[15px]"></span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="flex flex-shrink-0 max-w-full">
+                  <div class="w-16 flex w-max gap-x-1">
+                    <div>
+                      <div class="leading-none open-sans font-extralight text-sm text-[#DFDFDF] pr-[8px]">Drum</div>
+                      <div><input id="slider-volume" type="range" class="w-14" min="0" max="100" value="50" /></div>
+                    </div>
+                    <div>
+                      <label class="checkbox-container" for="checkbox5">
+                        <input type="checkbox" name="terms" id="checkbox5" />
+                        <span class="checkmark lg:w-[15px] lg:h-[15px]"></span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-span-4">
+              <div class="flex w-full instrument-switch h-[45px]">
+                <div class="flex-none border-r-2 border-[#3D3D3D] instrument-section-left">
+                  <div class="flex h-full px-4 cursor-pointer">
+                    <img src="images/Icons/href/left-arrow.svg" class="instrument-arrow lg:w-[9px]" alt="left-arrow" />
+                  </div>
+                </div>
+                <div class="w-full">
+                  <div class="grid grid-cols-3 h-full">
+                    <div class="instrument-switch-1 col-span-1 text-center font-semibold text-[#DFDFDF] justify-center flex items-center">Guitar</div>
+                    <div class="instrument-switch-choosen col-span-1 text-center font-semibold text-[#DFDFDF] justify-center flex items-center">Bass</div>
+                    <div class="instrument-switch-2 col-span-1 text-center font-semibold text-[#DFDFDF] justify-center flex items-center">Piano</div>
+                  </div>
+                </div>
+                <div class="flex-none border-l-2 border-[#3D3D3D] instrument-section-right">
+                  <div class="flex h-full px-4 cursor-pointer">
+                    <img src="images/Icons/href/right-arrow.svg" class="instrument-arrow lg:w-[9px]" alt="right-arrow" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-span-2">
+              <div class="float-right">
+                <div class="selected-instrument float-right lg:mr-[12%]">
+                  <h4 class="open-sans font-semibold text-sm text-[#F770DA]">Selected instrument</h4>
+                  <div class="float-right">
+                    <p class="open-sans text-sm font-light text-[#DFDFDF]">Drum</p>
+                  </div>
+                </div>
+
+                <div class="float-right lg:mr-[10%] lg:mt-[8%]">
+                  <div class="float-right grid grid-cols-1 flex justify-center items-center flex-grow">
+                    <a href="stave-fullscreen.html">
+                      <button class="full-screen w-full open-sans font-semibold text-base text-black lg:pl-3 lg:h-6">
+                        Full screen
+                        <div class="float-right lg:mt-[3%] lg:pl-3 lg:pr-3">
+                          <img src="images/Icons/href/full-screen.svg" alt="full-screen-icon" />
+                        </div>
+                      </button>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-[3%] px-[5%]">
+            <div class="flex items-center mb-[2%]">
+              <div class="roboto font-semibold text-xl text-white">
+                Vocal
+                <div class="flex-none text-sm font-semibold">0:00 - 3:42</div>
+              </div>
+
+              <div class="px-[2%]">
+                <img src="images/Icons/track/pause.svg" class="w-10" alt="pause-img" />
+              </div>
+
+              <div class="grow">
+                <div class="w-full">
+                  <div id="waveform-vocal" class="waveform-background py-[7px] px-[5px] mr-[2%] bg-[#1F0B1B] border rounded-[5px] border-[#969696]">
+                    <!-- the waveform will be rendered here -->
+                  </div>
+                </div>
+              </div>
+
+              <div class="audio-track-stave-button flex items-center justify-center ml-auto bg-[#1E1E1E] border border-[#707070] rounded-[4px] w-[72px] h-[72px]">
+                <img src="images/Icons/navigation/stave.svg" class="w-8" alt="stave-img" />
+              </div>
+            </div>
+            <div class="flex items-center mb-[2%]">
+              <div class="roboto font-semibold text-xl text-white">
+                Bass
+                <div class="flex-none text-sm font-semibold">0:00 - 3:42</div>
+              </div>
+
+              <div class="px-[2%]">
+                <img src="images/Icons/track/pause.svg" class="w-10" alt="pause-img" />
+              </div>
+
+              <div class="grow">
+                <div class="w-full">
+                  <div id="waveform-bass" class="waveform-background py-[7px] px-[5px] mr-[2%] bg-[#1F0B1B] border rounded-[5px] border-[#969696]">
+                    <!-- the waveform will be rendered here -->
+                  </div>
+                </div>
+              </div>
+
+              <div class="audio-track-stave-button flex items-center justify-center ml-auto bg-[#1E1E1E] border border-[#707070] rounded-[4px] w-[72px] h-[72px]">
+                <img src="images/Icons/navigation/stave.svg" class="w-8" alt="stave-img" />
+              </div>
+            </div>
+            <div class="flex items-center mb-[2%]">
+              <div class="roboto font-semibold text-xl text-white">
+                Guitar
+                <div class="flex-none text-sm font-semibold">0:00 - 3:42</div>
+              </div>
+
+              <div class="px-[2%]">
+                <img src="images/Icons/track/pause.svg" class="w-10" alt="pause-img" />
+              </div>
+
+              <div class="grow">
+                <div class="w-full">
+                  <div id="waveform-guitar" class="waveform-background py-[7px] px-[5px] mr-[2%] bg-[#1F0B1B] border rounded-[5px] border-[#969696]">
+                    <!-- the waveform will be rendered here -->
+                  </div>
+                </div>
+              </div>
+
+              <div class="audio-track-stave-button flex items-center justify-center ml-auto bg-[#1E1E1E] border border-[#707070] rounded-[4px] w-[72px] h-[72px]">
+                <img src="images/Icons/navigation/stave.svg" class="w-8" alt="stave-img" />
+              </div>
+            </div>
+            <div class="flex items-center mb-[2%]">
+              <div class="roboto font-semibold text-xl text-white">
+                Piano
+                <div class="flex-none text-sm font-semibold">0:00 - 3:42</div>
+              </div>
+
+              <div class="px-[2%]">
+                <img src="images/Icons/track/pause.svg" class="w-10" alt="pause-img" />
+              </div>
+
+              <div class="grow">
+                <div class="w-full">
+                  <div id="waveform-piano" class="waveform-background py-[7px] px-[5px] mr-[2%] bg-[#1F0B1B] border rounded-[5px] border-[#969696]">
+                    <!-- the waveform will be rendered here -->
+                  </div>
+                </div>
+              </div>
+
+              <div class="audio-track-stave-button flex items-center justify-center ml-auto bg-[#1E1E1E] border border-[#707070] rounded-[4px] w-[72px] h-[72px]">
+                <img src="images/Icons/navigation/stave.svg" class="w-8" alt="stave-img" />
+              </div>
+            </div>
+            <div class="flex items-center mb-[2%]">
+              <div class="roboto font-semibold text-xl text-white">
+                Drum
+                <div class="flex-none text-sm font-semibold">0:00 - 3:42</div>
+              </div>
+
+              <div class="px-[2%]">
+                <img src="images/Icons/track/pause.svg" class="w-10" alt="pause-img" />
+              </div>
+
+              <div class="grow">
+                <div class="w-full">
+                  <div id="waveform-drum" class="waveform-background py-[7px] px-[5px] mr-[2%] bg-[#1F0B1B] border rounded-[5px] border-[#969696]">
+                    <!-- the waveform will be rendered here -->
+                  </div>
+                </div>
+              </div>
+
+              <div class="audio-track-stave-button flex items-center justify-center ml-auto bg-[#1E1E1E] border border-[#707070] rounded-[4px] w-[72px] h-[72px]">
+                <img src="images/Icons/navigation/stave.svg" class="w-8" alt="stave-img" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white-17 col-span-1">
+        <div class="button-pink-6 lg:w-[70px] lg:h-[70px] flex lg:mt-20 mx-auto">
+          <img src="images/Icons/track/pause.svg" class="pause justify-center lg:w-11 mx-auto" alt="pause" />
+        </div>
+
+        <div class="button-pink-6 lg:w-[70px] lg:h-[70px] flex lg:mt-7 mx-auto">
+          <img src="images/Icons/track/loop.svg" class="pause justify-center lg:w-10 mx-auto" alt="pause" />
+        </div>
+
+        <div class="button-pink-6 lg:w-[70px] lg:h-[70px] lg:mt-7 mx-auto">
+          <div>
+            <img src="images/Icons/track/up(bpm).svg" class="up-bpm justify-center lg:w-[20.5px] lg:mx-auto lg:pt-[8px]" alt="pause" />
+          </div>
+
+          <div class="bpm-screen roboto font-extrabold text-lg text-white justify-center lg:pl-[17px]">144</div>
+
+          <div>
+            <img src="images/Icons/track/down(bpm).svg" class="down-bpm justify-center lg:w-[20px] lg:mx-auto lg:pb-[4px]" alt="pause" />
+          </div>
+        </div>
+
+        <div class="button-pink-6 lg:w-[70px] lg:h-[70px] flex lg:mt-7 lg:mx-auto">
+          <img src="images/Icons/track/cut.svg" class="pause justify-center lg:w-9 lg:mx-auto" alt="pause" />
+        </div>
+
+        <div class="button-pink-6 lg:w-[70px] lg:h-[70px] flex lg:mt-7 lg:mx-auto">
+          <img src="images/Icons/track/rew-section.svg" class="pause justify-center lg:w-[30px] lg:ml-5" alt="pause" />
+        </div>
+
+        <div class="button-pink-6 lg:w-[70px] lg:h-[70px] flex lg:mt-7 lg:mx-auto">
+          <img src="images/Icons/track/metronome.svg" class="pause justify-center lg:w-10 lg:pb-1 lg:mx-auto" alt="pause" />
+        </div>
+      </div>
+    </div>
+
+    <script src="styles/components/inputs/slider.js"></script>
+
+    <script type="module">
+      import WaveSurfer from "https://unpkg.com/wavesurfer.js@beta";
+
+      const waveSurferUtils = {
+        createObject: function (container, url) {
+          return {
+            /** HTML element or CSS selector (required) */
+            container: container,
+            /** The height of the waveform in pixels */
+            height: 58,
+            /** Render each audio channel as a separate waveform */
+            splitChannels: false,
+            /** Stretch the waveform to the full height */
+            normalize: false,
+            /** The color of the waveform */
+            waveColor: "#F6F6F6",
+            /** The color of the progress mask */
+            progressColor: "#00FFC2",
+            /** The color of the playpack cursor */
+            cursorColor: "#00FFC2",
+            /** The cursor width */
+            cursorWidth: 7,
+            /** Render the waveform with bars like this: ▁ ▂ ▇ ▃ ▅ ▂ */
+            barWidth: NaN,
+            /** Spacing between bars in pixels */
+            barGap: NaN,
+            /** Rounded borders for bars */
+            barRadius: NaN,
+            /** A vertical scaling factor for the waveform */
+            barHeight: NaN,
+            /** Vertical bar alignment **/
+            barAlign: "",
+            /** Minimum pixels per second of audio (i.e. zoom level) */
+            minPxPerSec: 1,
+            /** Stretch the waveform to fill the container, true by default */
+            fillParent: true,
+            /** Audio URL */
+            url: url,
+            /** Whether to show default audio element controls */
+            mediaControls: true,
+            /** Play the audio on load */
+            autoplay: false,
+            /** Pass false to disable clicks on the waveform */
+            interact: true,
+            /** Hide the scrollbar */
+            hideScrollbar: false,
+            /** Audio rate */
+            audioRate: 1,
+            /** Automatically scroll the container to keep the current position in viewport */
+            autoScroll: true,
+            /** If autoScroll is enabled, keep the cursor in the center of the waveform during playback */
+            autoCenter: true,
+            /** Decoding sample rate. Doesn't affect the playback. Defaults to 8000 */
+            sampleRate: 8000,
+          };
+        },
+      };
+
+      const vocal = WaveSurfer.create(waveSurferUtils.createObject("#waveform-vocal", "media/audio-1.mp3"));
+      const bass = WaveSurfer.create(waveSurferUtils.createObject("#waveform-bass", "media/audio-1.mp3"));
+      const guitar = WaveSurfer.create(waveSurferUtils.createObject("#waveform-guitar", "media/audio-1.mp3"));
+      const piano = WaveSurfer.create(waveSurferUtils.createObject("#waveform-piano", "media/audio-1.mp3"));
+      const drum = WaveSurfer.create(waveSurferUtils.createObject("#waveform-drum", "media/audio-1.mp3"));
+
+      wavesurfer.on("interaction", () => {
+        wavesurfer.play();
+      });
+    </script>
+
+    <script>
+      // Get the modal
+      var modal = document.getElementById("myModal");
+
+      // Get the button that opens the modal
+      var btn = document.getElementById("myBtn");
+
+      // Get the <span> element that closes the modal
+      var span = document.getElementsByClassName("close")[0];
+
+      // When the user clicks the button, open the modal
+      btn.onclick = function () {
+        modal.style.display = "block";
+      };
+
+      // When the user clicks on <span> (x), close the modal
+      span.onclick = function () {
+        modal.style.display = "none";
+      };
+
+      // When the user clicks anywhere outside of the modal, close it
+      window.onclick = function (event) {
+        if (event.target == modal) {
+          modal.style.display = "none";
+        }
+      };
+    </script>
+
+    <script>
+      /* When the user clicks on the button, 
+        toggle between hiding and showing the dropdown content */
+      function myFunction() {
+        document.getElementById("myDropdown").classList.toggle("show");
+      }
+
+      // Close the dropdown if the user clicks outside of it
+      window.onclick = function (event) {
+        if (!event.target.matches(".dropbtn")) {
+          var dropdowns = document.getElementsByClassName("dropdown-content");
+          var i;
+          for (i = 0; i < dropdowns.length; i++) {
+            var openDropdown = dropdowns[i];
+            if (openDropdown.classList.contains("show")) {
+              openDropdown.classList.remove("show");
+            }
+          }
+        }
+      };
+    </script>
+  </body>
+</html>

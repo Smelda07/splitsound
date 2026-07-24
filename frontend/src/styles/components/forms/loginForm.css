@@ -1,0 +1,106 @@
+body {
+    align-items: center;
+    justify-content: center;
+}
+
+.login-card{
+    background: rgba(18, 18, 18, 0.56);
+}
+
+.TC {
+    color: #FF43D6;
+    background-color: #121212;
+}
+
+.login-card-logo{
+    text-align: center;
+    justify-content: center;
+    display: flex;
+}
+
+.login-card a {
+    text-decoration: none;
+}
+
+.login-card a:hover {
+   text-decoration: underline;
+}
+
+.login-card-form{
+    display: flex;
+    flex-direction: column;
+}
+
+.login-card-form .form-item {
+    position: relative;
+}
+
+.login-card-form .checkbox {
+    text-align: right;
+    color: #A49B9B;
+}
+
+.login-card input[type="email"],
+.login-card input[type="username"],
+.login-card input[type="password"] {
+    outline: none;
+    background: rgba(30, 30, 30, 0.40);
+    border: 1px solid #2E2E2E;
+    border-radius: 2px;
+    transition:0.2s;
+}
+
+.login-card input[type="email"]:hover {
+    background: rgba(30, 30, 30, 0.70);
+    border: 1px solid #3D3D3D;
+}
+
+.login-card input[type="password"]:hover {
+    background: rgba(30, 30, 30, 0.70);
+    border: 1px solid #3D3D3D;
+}
+.login-card input[type="username"]:hover {
+    background: rgba(30, 30, 30, 0.70);
+    border: 1px solid #3D3D3D;
+}
+
+.login-card input[type="email"]:focus, .login-card input[type="password"]:focus, .login-card input[type="username"]:focus {
+    background: #1E1E1E;
+    border: 1px solid #3D3D3D;
+}
+
+.login-card-form button{
+    background: #FF43D6;
+    box-shadow: 20px 4px 30px rgba(0, 0, 0, 0.25);
+    border-radius: 35px;
+}
+
+.login-card-form button:hover{
+    background: #FF71E0;
+}
+
+.ForgotPassword{
+    text-align: center;
+    color: #979797;
+    letter-spacing: 0.16em;
+}
+
+@media only screen and (min-width: 1800px){
+    .login-card-container{
+        zoom:120%
+    }
+}
+
+@media only screen and (min-width:2420px){
+    .login-card-container{
+        zoom:130%
+    }
+}
+
+.tracking-widest-placeholder::placeholder {
+    letter-spacing: 1em;
+}
+
+.checkbox {
+    color: #A49B9B;
+}

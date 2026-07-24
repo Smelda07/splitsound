@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/components/forms/loginForm.css" />
+    <link rel="stylesheet" href="styles/backgrounds.css" />
+    <link rel="stylesheet" href="styles/font.css" />
+    <link rel="stylesheet" href="styles/components/inputs/switch.css" />
+    <link rel="stylesheet" href="styles/components/menu/sidemenu.css" />
+    <link rel="stylesheet" href="styles/stave.css" />
+    <link rel="stylesheet" href="styles/buttons.css" />
+    <link rel="stylesheet" href="styles/library.css" />
+    <link rel="stylesheet" href="styles/components/inputs/checkbox.css" />
+    <link rel="stylesheet" href="styles/components/inputs/slider-capacity.css" />
+    <link rel="stylesheet" href="styles/components/inputs/slider-volume.css" />
+    <link rel="stylesheet" href="styles/components/inputs/modal-create-folder.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.2.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.2.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles/components/inputs/checkbox.css" />
+    <title>Registrace</title>
+    <script src="tailwind.config.cdn.js"></script>
+  </head>
+  <body class="bg-linear-pink-10 flex tabletSM:block tabletMD:block tabletLG:block min-h-screen">
+    <div class="login-card-container square:min-h-screen square:pt-32 1366x768:min-h-screen 1366x768:pt-16 2xl:-mt-16 4xl:w-[25%] tabletLG:mt-0">
+      <div class="login-card min-h-screen tabletMD:min-h-screen lg:min-h-0 tabletLG:min-h-screen xs:pl-4 xs:pr-4 square:px-6 square:border-[1px] square:border-[#2C2C2C] square:rounded-[16px] square:pb-32 1366x768:pb-10 1366x768:border-[1px] 1366x768:border-[#2C2C2C] 1366x768:rounded-[16px] 1366x768:px-7 md:px-12 md:pb-4 lg:pb-12 lg:border-[1px] lg:border-[#2C2C2C] lg:rounded-[16px]">
+        <div class="arrow w-[8%] pt-6 ml-4 xs:ml-2 tabletMD:ml-4 tabletMD:mt-8 tabletLG:pt-8 tabletLG:pl-8 square:pt-7 square:w-[6.9%] square:ml-3 1366x768:ml-1 1366x768:w-[27px] lg:ml-[-16px] lg:mt-[8px]" style="display: inline-flex">
+          <a href="index.html" style="display: inline-table"><img src="images/Icons/href/back_arrow.svg" class="back-arrow" alt="back" /></a>
+        </div>
+
+        <div class="login-card-logo pt-2 xs:pt-32 4xl:mt-2 tabletSM:pt-20 tabletSM:px-8 tabletMD:pt-14 tabletMD:px-20 tabletLG:px-36 tabletLG:pt-56 iphone4:pt-[6px!important] square:pt-6 1366x768:pt-6 lg:pt-4">
+          <img src="images/Logo/splitsound.svg" class="w-[74%] square:w-[70%] 1366x768:w-[68%]" alt="Logo" />
+        </div>
+
+        <div class="login-card-form pt-4 pl-6 pr-6 4xl:mt-4 4xl:px-4 tabletSM:px-12 tabletMD:px-28 tabletLG:px-44 tabletLG:pt-20">
+          <div class="inputbox pb-[3%]">
+            <div class="4xl:mb-1">
+              <label for="email" class="email roboto font-black text-white text-lg square:text-base">Email</label>
+            </div>
+            <input type="email" id="email" class="text-lg font-medium roboto placeholder-[#3D3D3D] w-full h-11 pl-5 tabletMD:h-12 square:text-base text-[#9E9E9E] 1366x768:text-base 1366x768:pl-4 lg:text-md" placeholder="name@example.com" required />
+          </div>
+
+          <div class="inputbox pb-[3%]">
+            <div class="4xl:mb-1">
+              <label for="username" class="username roboto font-black text-white text-lg square:text-base 4xl:pb-4">Username</label>
+            </div>
+            <input type="username" id="username" class="username text-lg font-medium roboto placeholder-[#3D3D3D] w-full h-11 pl-5 tabletMD:h-12 square:text-base text-[#9E9E9E] 1366x768:text-lg 1366x768:pl-4 lg:text-md" placeholder="User7243" required />
+          </div>
+
+          <div class="inputbox pb-[3%]">
+            <div class="4xl:mb-1">
+              <label for="password" class="password roboto font-black text-white text-lg square:text-base">Password</label>
+            </div>
+            <input type="password" id="password" class="text-lg font-medium roboto placeholder-[#3D3D3D] w-full h-11 pl-5 tabletMD:h-12 square:text-base text-[#9E9E9E] 1366x768:text-base 1366x768:pl-4 lg:text-lg" placeholder="●●●●●●●●" required />
+          </div>
+
+          <div class="inputbox">
+            <div class="4xl:mb-1">
+              <label for="confirm-password" class="confirm-password roboto font-black text-white text-lg square:text-base 4xl:pb-4">Confirm password</label>
+            </div>
+            <input type="password" id="confirm-password" class="text-lg font-medium roboto placeholder-[#3D3D3D] w-full h-11 pl-5 tabletMD:h-12 text-[#9E9E9E] 1366x768:text-xl 1366x768:pl-4 lg:text-lg" placeholder="●●●●●●●●" required />
+          </div>
+
+          <label class="checkbox-container open-sans font-bold text-sm pt-[6%]" for="terms">
+            <input type="checkbox" name="terms" id="terms" />
+            I agree to the <mark class="TC"> Terms and Conditions </mark>
+            <span class="checkmark"></span>
+          </label>
+
+          <div class="open-sans font-bold text-xl text-black pt-6 tabletMD:pt-8 tabletLG:pt-10 4xl:mt-4">
+            <a href="app_home.html">
+              <button type="submit" class="w-full h-11 tabletMD:h-12">Sign in</button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

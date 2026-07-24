@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VexFlow Example</title>
+    <script src="https://unpkg.com/vexflow/releases/vexflow-debug.js"></script>
+    <style>
+      #music {
+        background-color: black; /* Šedé pozadí */
+      }
+    </style>
+  </head>
+  <body>
+    <div id="music"></div>
+
+    <script>
+      // Create an SVG renderer and attach it to the DIV element named "music".
+      const vf = new Vex.Flow.Factory({renderer: {elementId: "music", width: 500, height: 200}});
+      const score = vf.EasyScore();
+      const system = vf.System();
+
+      // Create a 4/4 measure and add notes
+      system
+        .addStave({
+          voices: [score.voice(score.notes("C#5/q, B4, A4, G#4", {stem: "up"}))],
+        })
+        .addClef("treble")
+        .addTimeSignature("4/4");
+
+      // Draw it!
+      vf.draw();
+
+      // Change the color of all relevant elements to white using JavaScript
+      const elementsToChange = [
+        "#music svg g.vf-stavenote path",
+        "#music svg g.vf-clef path",
+        "#music svg g.vf-timesignature path",
+        "#music svg g.vf-stave path", // Staff lines
+        "#music svg g.vf-voice path", // Note stems and beams
+      ];
+
+      elementsToChange.forEach(selector => {
+        document.querySelectorAll(selector).forEach(path => {
+          path.setAttribute("fill", "white");
+          path.setAttribute("stroke", "white");
+        });
+      });
+    </script>
+  </body>
+</html>

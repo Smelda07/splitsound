@@ -1,0 +1,23 @@
+
+> splitsound-frontend@0.1.0 build
+> vite build
+
+vite v7.3.6 building client environment for production...
+(node:54066) ExperimentalWarning: CommonJS module /mnt/c/xampp/htdocs/splitsound/frontend/vite.config.ts is loading ES Module /mnt/c/xampp/htdocs/splitsound/frontend/node_modules/vite/dist/node/index.js using require().
+Support for loading ES Module in require() is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+transforming...
+
+/images/Backgrounds/img_umělci-skupiny-2.png referenced in /images/Backgrounds/img_umělci-skupiny-2.png didn't resolve at build time, it will remain unchanged to be resolved at runtime
+✓ 42 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     0.40 kB │ gzip:   0.26 kB
+dist/assets/index-DeoIMnpv.css     36.99 kB │ gzip:   8.37 kB
+dist/assets/index-LF0RXmkq.js   1,461.09 kB │ gzip: 395.70 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 14.58s

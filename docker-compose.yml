@@ -1,0 +1,36 @@
+version: '3.8'
+services:
+  frontend:
+    image: node:18
+    working_dir: /app/frontend
+    volumes:
+      - ./frontend:/app/frontend
+      - /app/frontend/node_modules
+    command: sh -c "npm install && npm run dev -- --host"
+    ports:
+      - "5173:5173"
+
+  backend:
+    image: python:3.11
+    working_dir: /app/backend
+    volumes:
+      - ./backend:/app/backend
+    command: sh -c "pip install -U pip && pip install -e . && uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload"
+    ports:
+      - "8000:8000"
+    depends_on:
+      - redis
+
+  worker:
+    image: python:3.11
+    working_dir: /app/worker
+    volumes:
+      - ./worker:/app/worker
+    command: sh -c "pip install -U pip && pip install -e . && python worker.py"
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"
